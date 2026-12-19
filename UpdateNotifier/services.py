@@ -26,7 +26,7 @@ def get_service_info(service: dict, type: str) -> dict[str, str]:
         return {
             "name": service["repo_name"],
             "version": service["available_versions"][0]["version"],
-            "url": f"https://artifacthub.io/packages/helm/{service['repo_name']}",
+            "url": f"https://artifacthub.io/packages/helm/{service['repo_name'][5:]}",
         }
     return {
         "name": service["repo_name"],
